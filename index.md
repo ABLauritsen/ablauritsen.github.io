@@ -7,7 +7,7 @@ CNRS & CEREMADE, Université Paris-Dauphine, PSL University
 Place du Maréchal de Lattre de Tassigny   
 75016 Paris, France  
 **Office**: B601   
-**email**: [lauritsen@ceremade.dauphine.fr](mailto:lauritsen@ceremade.dauhpine.fr)   
+**email**: [lauritsen@ceremade.dauphine.fr](mailto:lauritsen@ceremade.dauphine.fr)   
 
 
 

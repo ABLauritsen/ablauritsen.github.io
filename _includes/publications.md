@@ -1,5 +1,7 @@
 ## Publications 
 ### Density Functional Theory   
+ - *Well-posedness of the geometric time-dependent Kohn-Sham equations on the torus*    
+A. B. Lauritsen, M. Lewin, and J. Oldenburg, [arXiv:2612.07267](https://doi.org/10.48550/arXiv.2612.07267) (2026)   
  - *Sobolev theory for the inverse problem of time-dependent density functional theory on the torus*    
 A. B. Lauritsen, M. Lewin, and J. Oldenburg, [arXiv:2611.22942](https://doi.org/10.48550/arXiv.2611.22942) (2026)   
  - *Variational and geometric time-dependent density-functional theory of electronic systems*    
